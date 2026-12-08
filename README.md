@@ -1,7 +1,5 @@
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
 
-### DATE: 24-11-2026
-
 ### REGISTER NUMBER : 212224060156
 
 # 1. AIM
